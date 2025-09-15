@@ -1,0 +1,1 @@
+Use the text editor to add your content. GitHub Wikis primarily use Markdown for formatting, though you can select other formats from the "Edit mode" dropdown.
